@@ -20,10 +20,10 @@ const handler = createToolHandler({
 export default defineTool({
   manifest: {
     pluginId: 'acedataShortUrl',
-    version: '0.1.0',
+    version: '0.1.1',
     name: { en: 'Ace Data Cloud Short URL', 'zh-CN': 'Ace Data Cloud 短链接' },
     description: { en: 'Create a shareable short link from one confirmed destination URL.', 'zh-CN': '确认一个可公开分享的目标网址后创建短链接。' },
-    versionDescription: { en: 'Initial FastGPT release', 'zh-CN': '首个 FastGPT 版本' },
+    versionDescription: { en: 'Update bundled Zod to 4.6.6', 'zh-CN': '升级包内 Zod 至 4.6.6' },
     author: 'Ace Data Cloud',
     repoUrl: 'https://github.com/AceDataCloud/ShortURLFastGPT',
     tutorialUrl: 'https://github.com/AceDataCloud/ShortURLFastGPT#quick-start',
